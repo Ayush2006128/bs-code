@@ -1,10 +1,9 @@
-import { Button } from "@/components/ui/button"
-import { Wand2 } from "lucide-react";
+import CodeEditor from "@/components/CodeEditor";
 
 function App() {
   return (
     <div className="flex min-h-svh flex-col items-center justify-center">
-      <Button><Wand2/>Click me</Button>
+      <CodeEditor></CodeEditor>
     </div>
   )
 }

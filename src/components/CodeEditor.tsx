@@ -1,3 +1,11 @@
+import Editor from "@monaco-editor/react";
 export default function CodeEditor() {
-    return <div>CodeEditor</div>
+    return (
+        <Editor
+            height="100vh"
+            defaultLanguage="javascript"
+            defaultValue="// some comment"
+            theme="vs-dark"
+        />
+    )
 }
